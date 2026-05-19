@@ -7,7 +7,7 @@
       <!-- Timer -->
       <p>Elapsed Time: {{ elapsedTime }}</p>
       <!-- Winning message -->
-      <h1 v-if="true">TRY TO WON !!</h1>
+      <h1 v-if="true">YOU HAVE WON!!</h1>
       <!-- Shuffled puzzle -->
       <div class="row">
         <!-- Idividual image slice -->
