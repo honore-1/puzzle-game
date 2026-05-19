@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-Puzzle Game 
-NIYIBIKOZE Frank
-=======
-# game-2025
+nganji honore puzzle game
 
 ## Project setup
 ```
